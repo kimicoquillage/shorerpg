@@ -2,7 +2,7 @@
   font-family: "Oranienbaum", serif;
   font-weight: 400;
   font-style: normal;
-  width: 800px;
+  width: 550px;
   background-image:
         radial-gradient(circle, rgba(0,0,0,.6), rgba(0,0,0,.4)),
         url("https://picsum.photos/1200/800");
@@ -18,14 +18,14 @@
 .ligne-joueurs {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-left: 20px;
-  margin-right: 20px;
+  gap: 5px;
+  margin-left: 10px;
+  margin-right: 10px;
 }
 
 .joueur {
   letter-spacing: 0.5px;
-  font-size: 13px;
+  font-size: 11px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -33,8 +33,8 @@
 
 .avatar {  
   flex-shrink: 0;
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
   background-size: cover;
   background-position: center;
   border-radius: 100%;
@@ -87,7 +87,7 @@
   font-family: "Cormorant SC", serif;
   font-weight: 500;
   font-style: normal;
-  font-size: 19px;
+  font-size: 14px;
   text-align: center;
   margin-bottom: 2px;
 }
@@ -104,7 +104,7 @@
   font-style: italic;
   margin: 2px;
   color: #B8B197;
-  font-size: 15px;
+  font-size: 13px;
   text-align: center;
 }
 
@@ -117,8 +117,8 @@
 
 .nuit {  
   flex-shrink: 0;
-  width: 40px;
-  height: 40px;
+  width: 35px;
+  height: 35px;
   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO_gBwh9sVcxJAx4X3SMS3gsPD_qQwiSsIjuy_5YW7Dg-rd5H6onxdFzs&s=10");
   background-size: cover;
   background-position: center;
@@ -127,8 +127,8 @@
 
 .jour {  
   flex-shrink: 0;
-  width: 40px;
-  height: 40px;
+  width: 35px;
+  height: 35px;
   background-image: url("https://cdn-icons-png.flaticon.com/512/1146/1146885.png");
   background-size: cover;
   background-position: center;
@@ -138,10 +138,10 @@
 
 .date {
   font-family: "Cormorant SC", serif;
-  font-size: 17px;
+  font-size: 14px;
   text-align: center;
   box-sizing: border-box;
-  padding-right: 30px;
+  padding-right: 20px;
   line-height: 16px;
 }
 
@@ -173,7 +173,7 @@
 }
 
 .titre .ligne-h {
-  width: 100px;
+  width: 50px;
   margin: 0px;
     background: linear-gradient(
       to left,
@@ -183,7 +183,7 @@
 }
 
 .etoile {
-  font-size:20px;
+  font-size:15px;
   color: #d6ad70;
   text-shadow: 0 0 5px rgba(0,0,0,.5);
   flex-shrink: 0;
