@@ -1,6 +1,7 @@
 .jars-grid {
   width: 300px;
-  margin: 20px auto;
+  margin-left: auto;
+  margin-right: auto;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 25px;
