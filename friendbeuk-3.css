@@ -10,7 +10,7 @@
   border-radius: 22px;
   padding: 20px;
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: 1fr 1fr;
   font-family: "Mynerve", cursive;
   font-weight: 600;
   font-size: 11.8px;
@@ -19,7 +19,6 @@
 
 .left {
   display: grid;
-  grid-template-rows: 1.25fr 0.4fr 1.65fr;
   gap: 10px;
 }
 
@@ -140,6 +139,7 @@
   height: 50px;
   background-image: url('https://static.vecteezy.com/system/resources/thumbnails/068/122/957/small_2x/doodle-sparkle-shiny-sparkle-hand-drawn-style-png.png');
   background-size:cover;
+  background-repeat:no-repeat;
   z-index: 2;
   transform: rotate(-5deg);
   pointer-events: none;
@@ -154,6 +154,7 @@
   height: 40px;
   background-image: url('https://static.vecteezy.com/system/resources/thumbnails/067/820/054/small/cartoon-sparkling-icons-with-three-different-colors-png.png');
   background-size:cover;
+  background-repeat:no-repeat;
   z-index: 2;
   transform: rotate(5deg);
   pointer-events: none;
