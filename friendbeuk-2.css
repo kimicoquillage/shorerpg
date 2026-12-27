@@ -3,8 +3,8 @@
 }
 
 .friendbook {
-  width: 600px;
-  aspect-ratio: 1.5/1;
+  width: 610px;
+  height: 500px;
   background-image: url('https://i.pinimg.com/736x/b9/f2/fb/b9f2fb4e6db635696e3ebd68dda4340d.jpg');
   background-size: cover;
   border-radius: 22px;
