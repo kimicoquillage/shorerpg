@@ -1,0 +1,325 @@
+* {
+  box-sizing: border-box;
+}
+
+.friendbook {
+  display:flex;
+  gap: 10px;
+  width: 600px;
+  height: 465px;
+  background-image: url('https://i.pinimg.com/736x/b9/f2/fb/b9f2fb4e6db635696e3ebd68dda4340d.jpg');
+  background-size: cover;
+  border-radius: 22px;
+  padding: 10px;
+  font-size: 9px;    
+  font-family: "Playwrite GB J", cursive;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.bio {
+  display: flex;
+}
+
+.picture {
+  width: 140px;
+  height:140px;
+  background-size: cover;
+  transform: rotate(-2.5deg);
+  z-index: 1;
+  border-radius:5px;
+}
+
+.picture::before {
+  content: "";
+  position: absolute;
+  top: -10;
+  left: 20;
+  width: 110px;
+  height: 25px;
+  background: rgba(255, 255, 255, 0.4);
+  z-index: 2;
+  transform: rotate(2.5deg);
+  pointer-events: none;
+}
+
+.info {
+  width: 170px;
+  height: 160px;
+  padding: 10px;
+  background: white;
+  border-radius:15px;
+}
+
+.profil-row {
+  display: flex;
+  width: 100%;
+  margin-bottom: 6px;
+  gap: 10px;
+}
+
+.profil-row:nth-child(1) .quest {  
+  background: rgba(255, 179, 241, 0.4);
+}
+
+.profil-row:nth-child(2) .quest {  
+  background: rgba(184, 179, 255, 0.4);
+}
+
+.profil-row:nth-child(3) .quest {  
+  background: rgba(235, 208, 138, 0.4);
+}
+
+.profil-row:nth-child(4) .quest {  
+  background: rgba(174, 235, 232, 0.4);
+}
+.profil-row:nth-child(5) .quest {  
+  background: rgba(187, 235, 174, 0.4);
+}
+.profil-row:nth-child(6) .quest {  
+  background: rgba(247, 164, 134, 0.4);
+}
+
+.profil-row .quest {
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+.answ {
+  color: #1D4099;
+  letter-spacing: 1px;
+  flex: 1;
+  box-sizing: border-box;
+  padding-left: 6px;
+  border-bottom: dashed grey 1px;
+  font-family: "Give You Glory", cursive;
+}
+
+.rencontre {
+  margin-top: 10px;
+  width: 310px;
+  border-radius: 20px;
+  background: #FFF8F0;
+  padding: 10px 20px;
+  border: 1px dotted pink;
+}
+
+.rencontre div:first-child {
+  margin-bottom: 5px;
+}
+
+.rencontre div:nth-child(2) {
+  margin-bottom: -10px;
+}
+
+.personality {
+  margin-top: 10px;
+  width: 295px;
+  border-radius: 20px;
+  background: white;
+  padding: 10px;
+}
+
+.decoration {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 16px;
+  line-height: 1;
+  z-index: 1;
+}
+
+.trait {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.trait span:first-child {
+  text-align: right;
+}
+
+.trait span:nth-child(2) {
+  text-align: left;
+}
+
+.line {
+  height: 5px;
+  border-radius: 10px;
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ch {
+background: linear-gradient(90deg,rgba(191, 220, 227, 1) 0%, rgba(255, 240, 194, 1) 56%, rgba(160, 207, 235, 1) 100%);
+}
+
+.tai {
+background: linear-gradient(90deg,rgba(217, 143, 169, 1) 0%, rgba(242, 172, 126, 1) 56%, rgba(249, 217, 255, 1) 100%);
+}
+
+.tim {
+background: linear-gradient(90deg,rgba(161, 143, 199, 1) 0%, rgba(168, 181, 240, 1) 57%, rgba(203, 212, 206, 1) 100%);
+}
+
+.bav {
+background: linear-gradient(90deg,rgba(227, 208, 163, 1) 0%, rgba(213, 238, 242, 1) 57%, rgba(169, 199, 174, 1) 100%);
+}
+
+.dr {
+background: linear-gradient(90deg,rgba(227, 179, 163, 1) 0%, rgba(245, 235, 203, 1) 57%, rgba(205, 206, 250, 1) 100%);
+}
+
+.sp {
+background: linear-gradient(90deg,rgba(199, 219, 197, 1) 0%, rgba(235, 235, 209, 1) 57%, rgba(177, 224, 210, 1) 100%);
+}
+
+.diu {
+background: linear-gradient(90deg,rgba(219, 214, 197, 1) 0%, rgba(209, 213, 235, 1) 57%, rgba(182, 224, 177, 1) 100%);
+}
+
+.block {
+  width: 260px;
+  background: white;
+  border-radius: 20px;
+  padding: 10px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.blue {
+  margin-bottom: 10px;
+}
+
+.blue .quest {
+  margin-top: 8px;
+}
+
+.green .quest {
+  margin-top: 8px;
+}
+
+.block .answ {
+  margin-top: 2px;
+  margin-bottom:8px;
+  width: 100%;
+  padding: 5px 15px;
+  border-radius: 10px;
+  border-bottom: none;
+  color: #1D4099;
+  overflow:scroll;
+}
+
+.blue .answ {
+  background: #DAEDF7;
+}
+
+.green .answ {
+  background: #E3F2D5;
+}
+
+.row-astro {
+  margin-left:40px;
+}
+
+.row-lieu {
+  margin-right:50px;
+}
+
+.row-hobb {
+  margin-left:40px;
+}
+
+.row-astro::before {
+  content: "";
+  left: 350px;
+  position: absolute;
+  width: 30px;
+  height: 45px;
+  background-image: url('https://i.pinimg.com/1200x/5f/17/0d/5f170db49ebf616fda5bed4951e7734d.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.row-lieu::before {
+  content: "";
+  left: 520px;
+  position: absolute;
+  width: 50px;
+  height: 45px;
+  background-image: url('https://i.pinimg.com/1200x/c8/45/0c/c8450c526ad22a6ab3df5eae929f776f.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.row-hobb::before {
+  content: "";
+  left: 345px;
+  position: absolute;
+  width: 40px;
+  height: 37px;
+  background-image: url('https://media.istockphoto.com/id/1291097848/vector/cute-cartoon-girl-playing-hokey.jpg?s=612x612&w=0&k=20&c=x4BGa-vrBEZrPXgr_kh5hGXZ5Z3kiX9jWMcxKJ65VeM=');
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.row-mots div:nth-child(2) {
+  display: flex;
+  gap: 5px;
+  font-size: 9px;
+}
+
+.row-crush {
+  margin-right:30px;
+}
+
+.row-sad {
+  margin-left:30px;
+}
+
+.row-fear {
+  margin-left:25px;
+}
+
+.row-crush::before {
+  content: "";
+  left: 540px;
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background-image: url('https://st2.depositphotos.com/2229436/5670/v/950/depositphotos_56708191-stock-illustration-hand-drawn-red-heart.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.row-sad::before {
+  content: "";
+  left: 345px;
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background-image: url('https://i.pinimg.com/736x/69/a8/88/69a888f8c255402b10b1486746fc96b1.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.row-fear::before {
+  content: "";
+  left: 340px;
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background-image: url('https://i.pinimg.com/736x/0f/83/2e/0f832e788daad4bca8353083b6b6d69b.jpg');
+  background-size: 180%;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
