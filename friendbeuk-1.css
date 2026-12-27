@@ -1,0 +1,346 @@
+* {
+  box-sizing: border-box;
+}
+
+.friendbook {
+  width: 600px;
+  aspect-ratio: 1.5/1;
+  background-image: url('https://i.pinimg.com/736x/b9/f2/fb/b9f2fb4e6db635696e3ebd68dda4340d.jpg');
+  background-size: cover;
+  border-radius: 22px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  font-family: "Mynerve", cursive;
+  font-weight: 600;
+  font-size: 11.8px;
+  letter-spacing: 0.4px;
+}
+
+.left {
+  display: grid;
+  grid-template-rows: 1.25fr 0.4fr 1.65fr;
+  gap: 10px;
+}
+
+.top-blocks {
+  display: flex;
+}
+
+.block {
+  border-radius: 10px;
+}
+
+.picture {
+  width: 140px;
+  height:140px;
+  background-size: cover;
+  transform: rotate(-2.5deg);
+  z-index: 1;
+}
+
+.picture::before {
+  content: "";
+  position: absolute;
+  top: -10;
+  left: 20;
+  width: 110px;
+  height: 25px;
+  background: rgba(255, 255, 255, 0.4);
+  z-index: 2;
+  transform: rotate(2.5deg);
+  pointer-events: none;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 170px;
+  height: 155px;
+  padding: 7px;
+  background: white;
+}
+
+.profil-row {
+  display: flex;
+  align-items: baseline;
+  width: 100%;
+  margin-bottom: 2px;
+  gap: 5px;
+}
+
+.t-profil {
+  padding: 1px 5px;
+  border-radius: 5px;  
+  font-family: "Schoolbell", cursive;
+}
+
+.profil-row:nth-child(1) .t-profil {  
+  background: rgba(255, 179, 241, 0.4);
+}
+
+.profil-row:nth-child(2) .t-profil {  
+  background: rgba(184, 179, 255, 0.4);
+}
+
+.profil-row:nth-child(3) .t-profil {  
+  background: rgba(235, 208, 138, 0.4);
+}
+
+.profil-row:nth-child(4) .t-profil {  
+  background: rgba(174, 235, 232, 0.4);
+}
+.profil-row:nth-child(5) .t-profil {  
+  background: rgba(187, 235, 174, 0.4);
+}
+.profil-row:nth-child(6) .t-profil {  
+  background: rgba(247, 164, 134, 0.4);
+}
+
+.a-profil {
+  color: #1D4099;
+  letter-spacing: 1px;
+  flex: 1;
+  box-sizing: border-box;
+  border-bottom: dashed grey 1px;
+}
+
+.rencontre {
+  width: 310px;
+  background: #FFF8F0;
+  padding: 7px 15px;
+  border: 1px dotted pink;
+}
+
+.rencontre div:first-child {
+  font-family: "Schoolbell", cursive;
+}
+
+.rencontre div:nth-child(2) {
+  letter-spacing: 1px;
+  padding: 2px 15px;
+  color: #1D4099;
+  border-bottom: dashed grey 1px;
+}
+
+.personality {
+  width: 295px;
+  background: white;
+  padding-top: 10px;
+  padding-right: 5px;
+}
+
+.personality::before {
+  content: "";
+  position: absolute;
+  top: 240;
+  left: 10;
+  width: 50px;
+  height: 50px;
+  background-image: url('https://static.vecteezy.com/system/resources/thumbnails/068/122/957/small_2x/doodle-sparkle-shiny-sparkle-hand-drawn-style-png.png');
+  background-size:cover;
+  z-index: 2;
+  transform: rotate(-5deg);
+  pointer-events: none;
+}
+
+.trait::before {
+  content: "";
+  position: absolute;
+  top: 430;
+  left: 300;
+  width: 40px;
+  height: 40px;
+  background-image: url('https://static.vecteezy.com/system/resources/thumbnails/067/820/054/small/cartoon-sparkling-icons-with-three-different-colors-png.png');
+  background-size:cover;
+  z-index: 2;
+  transform: rotate(5deg);
+  pointer-events: none;
+}
+.trait {
+  display: grid;
+  grid-template-columns: 70px 1fr 70px;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 0;
+}
+
+.trait span:first-child {
+  text-align: right;
+}
+
+.trait span:nth-child(2) {
+  text-align: left;
+}
+
+.line {
+  height: 5px;
+  border-radius: 10px;
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ch {
+  background-image: url('https://i.pinimg.com/736x/ff/b3/f5/ffb3f571c68cf9c620b3f6ca8633eeda.jpg');
+}
+
+.tai {
+  background-image: url('https://i.pinimg.com/736x/ca/22/fa/ca22fa28f9192080b04ff36916f8c7e6.jpg');
+}
+
+.tim {
+  background-image: url('https://i.pinimg.com/1200x/d9/e2/a9/d9e2a9f4dd3d58c0d4269ed6c877b20c.jpg');
+}
+
+.bav {
+  background-image: url('https://i.pinimg.com/736x/f7/5c/00/f75c007f32078e2f6faee671a86902da.jpg');
+}
+
+.dr {
+  background-image: url('https://i.pinimg.com/736x/23/75/0e/23750ea57551db9287333c45badd58ee.jpg');
+}
+
+.sp {
+  background-image: url('https://i.pinimg.com/736x/94/72/a8/9472a8254d41b85b771ea43396850fce.jpg');
+}
+
+.diu {
+  background-image: url('https://i.pinimg.com/736x/af/5b/0a/af5b0a0b3e6c098eaffb1cc52acd9e9d.jpg');
+}
+
+.decoration {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 15px;
+  line-height: 1;
+  z-index: 1;
+}
+
+.right-column {
+  display: grid;
+  grid-template-rows: 1.2fr 1fr;
+  gap: 10px;
+  justify-items: end;
+}
+
+.blue {
+  width: 240px;
+  background: white;
+  border-radius: 20px;
+  padding: 10px;
+  font-size:10px;
+  font-family: "Schoolbell", cursive;
+  letter-spacing: 1px;
+}
+
+.blue .answ {
+  background: #DAEDF7;
+  width: 100%;
+  padding: 5px 15px;
+  border-radius: 10px;
+  color: #1D4099;
+  font-family: "mynerve", cursive;
+  letter-spacing: 1px;
+  overflow:scroll;
+}
+
+.row-simple {
+  margin-bottom: 5px;
+}
+
+.row-fx{
+  display: flex;
+  margin-bottom: 5px;
+  gap: 6px;
+}
+
+.emoticon{
+  background-size: cover;
+  width: 35px;
+  height: auto;
+}
+
+.question-three {
+  display:flex;
+  gap: 5px;
+  font-size: 9px;
+}
+
+.astro .emoticon{
+  background-image: url('https://i.pinimg.com/1200x/5f/17/0d/5f170db49ebf616fda5bed4951e7734d.jpg');
+}
+
+.hobb .emoticon{
+  background-image: url('https://media.istockphoto.com/id/1291097848/vector/cute-cartoon-girl-playing-hokey.jpg?s=612x612&w=0&k=20&c=x4BGa-vrBEZrPXgr_kh5hGXZ5Z3kiX9jWMcxKJ65VeM=');
+}
+
+.lieu .emoticon{
+  background-image: url('https://i.pinimg.com/1200x/c8/45/0c/c8450c526ad22a6ab3df5eae929f776f.jpg');
+  background-size:130%;
+  background-repeat: no-repeat;
+  width: 40px;
+}
+
+.green {
+  width: 255px;
+  background: white;
+  border-radius: 20px;
+  padding: 10px;
+  font-size:10px;
+  font-family: "Schoolbell", cursive;
+  letter-spacing: 1px;
+}
+
+.green .answ {
+  background: #E3F2D5;
+  width: 100%;
+  padding: 5px 15px;
+  border-radius: 10px;
+  color: #1D4099;
+  font-family: "mynerve", cursive;
+  letter-spacing: 1px;
+  overflow:scroll;
+}
+
+.question-row {
+  width: 100%;
+}
+
+.cr .emoticon {
+  background-image: url('https://st2.depositphotos.com/2229436/5670/v/950/depositphotos_56708191-stock-illustration-hand-drawn-red-heart.jpg');
+  width: 30px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.sad .emoticon {
+  background-image: url('https://i.pinimg.com/736x/69/a8/88/69a888f8c255402b10b1486746fc96b1.jpg');
+  width: 40px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.peur .emoticon {
+  background-image: url('https://i.pinimg.com/736x/0f/83/2e/0f832e788daad4bca8353083b6b6d69b.jpg');
+  width: 25px;
+  background-size: 260%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.green::before {
+  content: "";
+  position: absolute;
+  top: 380;
+  left: 560;
+  width: 60px;
+  height: 60px;
+  background-image: url('https://png.pngtree.com/png-clipart/20250228/original/pngtree-cute-hand-drawn-cartoon-flowers-vector-png-image_20530775.png');
+  background-size:cover;
+  z-index: 2;
+  transform: rotate(-5deg);
+  pointer-events: none;
+}
